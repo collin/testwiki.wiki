@@ -1,6 +1,6 @@
 <a name="top" />
 
-Week 1
+[Week 1](#w1)
 
 - [Day 1](#w1d1)
 
@@ -13,6 +13,8 @@ Week 1
 - [Day 5](#w1d4)
 
 </details>
+
+<a name="w1" />
 
 # Week 1
 
