@@ -2,8 +2,6 @@
 
 # Week 1
 
-<details><summary>Click to Expand</summary>
-
 - [Day 1](#w1d1)
 
 - [Day 2](#w1d2)
