@@ -50,7 +50,7 @@
 ## Day 5
 - Conway's Game of Life: https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life
 
-#Week 2
+# Week 2
 
 <details><summary>Click to Expand</summary>
 
