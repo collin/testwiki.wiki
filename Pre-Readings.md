@@ -16,9 +16,9 @@
 
 </details>
 
-<a name="w1d1" />
-
 # Week 1
+
+<a name="w1d1" />
 
 ## Day 1
 
