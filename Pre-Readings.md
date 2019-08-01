@@ -20,7 +20,7 @@
 
 <a name="w1d1" />
 
-## Day 1
+### Day 1
 
 - https://www.youtube.com/watch?v=5pmSAEeMsfo&feature=youtu.be
 - Git Basics: https://git-scm.com/book/en/v2/Getting-Started-Git-Basics
@@ -28,7 +28,7 @@
 
 <a name="w1d2" />
 
-## Day 2
+### Day 2
 - Thoughts on Debugging: https://www.bignerdranch.com/blog/thoughts-on-debugging-2/
 - HTML Basics: https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics
 - What is the DOM?: https://css-tricks.com/dom/
