@@ -1,22 +1,24 @@
 <a name="top" />
 
-[Week 1](#w1)
+## Contents
 
-- [Day 1](#w1d1)
+- [Week 1](#w1)
 
-- [Day 2](#w1d2)
+  - [Day 1](#w1d1)
 
-- [Day 3](#w1d3)
+  - [Day 2](#w1d2)
 
-- [Day 4](#w1d4)
+  - [Day 3](#w1d3)
 
-- [Day 5](#w1d4)
+  - [Day 4](#w1d4)
+
+  - [Day 5](#w1d4)
 
 </details>
 
 <a name="w1" />
 
-# Week 1
+## Week 1
 
 <a name="w1d1" />
 
