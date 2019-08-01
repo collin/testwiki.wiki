@@ -13,3 +13,5 @@
 [Grid Garden](https://github.com/jekyll/jekyll.wiki.git)
 
 [CSS Newspaper](https://fullstackacademy.github.io/css-newspaper/)
+
+[CSS Diner](http://css-dinner.fullstackacademy.com/)
