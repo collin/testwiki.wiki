@@ -1,5 +1,6 @@
 <a name="top" />
 <details><summary>Week 1</summary>
+
 - [Day 1](#w1d1)
 
 - [Day 2](#w1d2)
