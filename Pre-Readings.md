@@ -36,37 +36,37 @@
 
 <a name="w1d3" />
 
-## Day 3
+### Day 3
 - Pre-reading for Flexbox workshop: https://learn.fullstackacademy.com/workshop/59a5c455ef80a400044dacde/content/59a5c95a4c4499000451675e/text
 - Intro to DOM Events: https://www.smashingmagazine.com/2013/11/an-introduction-to-dom-events/
 
 <a name="w1d4" />
 
-## Day 4
+### Day 4
 - An Introduction to DOM events: https://www.smashingmagazine.com/2013/11/an-introduction-to-dom-events/
 
 <a name="w1d5" />
 
-## Day 5
+### Day 5
 - Conway's Game of Life: https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life
 
 # Week 2
 
 <details><summary>Click to Expand</summary>
 
-## Day 1
+### Day 1
 - Schema Design Overview: https://medium.com/@kimtnguyen/relational-database-schema-design-overview-70e447ff66f9
 
-## Day 2
+### Day 2
 - Async/Await: The Hero Javascript Deserved: https://www.twilio.com/blog/2015/10/asyncawait-the-hero-javascript-deserved.html
 - Node-postgres Docs (Read sections Welcome and Queries): https://node-postgres.com/
 - REST Anti-Patterns and Mistakes: https://gist.github.com/omriBernstein/9f9c5f39afacc84faf44503fd64369cb
 
-## Day 3
+### Day 3
 - Watch Sequelize An Introduction: https://youtu.be/qsDvJrGMSUY
 - Skim Sequelize Guides' Getting Started to see what is available: https://sequelize-guides.netlify.com/getting-started/
 
-## Day 4
+### Day 4
 - Sequelize - Eager Loading: https://sequelize-guides.netlify.com/eager-loading/
 - Sequelize - Instance and Class Methods: https://sequelize-guides.netlify.com/instance-and-class-methods/
 - Express - Error Handling: https://expressjs.com/en/guide/error-handling.html
