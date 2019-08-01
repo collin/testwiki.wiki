@@ -1,5 +1,7 @@
 <a name="top" />
+
 # Week 1
+
 <details><summary>Click to Expand</summary>
 
 - [Day 1](#w1d1)
