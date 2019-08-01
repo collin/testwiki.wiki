@@ -1,9 +1,13 @@
 <a name="top" />
 <details><summary>Week 1</summary>
 - [Day 1](#w1d1)
+
 - [Day 2](#w1d2)
+
 - [Day 3](#w1d3)
+
 - [Day 4](#w1d4)
+
 - [Day 5](#w1d4)
 
 </details>
