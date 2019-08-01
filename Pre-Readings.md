@@ -2,7 +2,7 @@
 
 ## Contents
 
-- [Week 1](#w1)
+<details><summary>Week 1</summary>
 
   - [Day 1](#w1d1)
 
