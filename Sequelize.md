@@ -1,0 +1,1 @@
+https://medium.com/@julianne.marik/sequelize-associations-magic-methods-c72008db91c9
