@@ -76,10 +76,9 @@
 - Express - Error Handling: https://expressjs.com/en/guide/error-handling.html
 - Trip Planner Pre-reading: https://learn.fullstackacademy.com/workshop/5a709ec934f42b0004ded97f/content/5a709ec934f42b0004ded98a/text
 
-</details>
-
 [Back to top](#top)
 
+</details>
 
 # Week 3
 
