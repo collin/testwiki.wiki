@@ -1,1 +1,16 @@
-Welcome to the testwiki wiki!
+## 🛠️ Helpful Resources/Links
+
+- [🗺 Stack Map Diagram](https://fullstackacademy.github.io/stack-map/)
+- [📺 Video: Debugging Node](https://youtu.be/N9w__SIB-wA)
+- [📖 Effective git and github usage for pairing on workshops](https://gist.github.com/omriBernstein/4fd2c21be8416d5e5a69aabc6fa94b82)
+- [📺 Additional Video outlining Github workflow when pairing on Workshops](http://www.youtube.com/watch?v=VJHyW8OmSaI)
+- [📖 Fullstack Student / Alumni Blogs List](https://github.com/FullstackAcademy/student-blogs)
+- [📖 Gist: Debugging](https://gist.github.com/glebec/8a0d06e54a4b3f95a33392f948e97b6a)
+- [📺 Video: Debugging](https://youtu.be/-NoR8H_mrC0)
+- [📖 Gist: Some code wars problems, categorized](https://gist.github.com/joedotjs/7614f84264bf20e49d39)
+- [📖 Gist: Book Recommendations](https://gist.github.com/glebec/c8139b51feb86005504810b8f58a696c)
+- [📖 Oh-My-ZSH cheatsheet](https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet)
+- [📖 MVC vs Redux (Flux)](https://blog.gisspan.com/2017/02/Redux-Vs-MVC,-Why-and-How.html)
+- [📖 Gist: Functional Programming](https://gist.github.com/glebec/a5c9309c7615d4bbdb838a4973e0f9d7)
+- [🗓 Calendar](https://calendar.google.com/calendar/embed?src=fullstackacademy.com_4v4de2j7dvk9695lcpk4enkcmc%40group.calendar.google.com&ctz=America%2FChicago)
+- [📺 How to Sync Google Calendar & Asana](https://youtu.be/IXfjsC5L2-4)
