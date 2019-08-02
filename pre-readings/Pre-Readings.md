@@ -24,7 +24,7 @@
 
 ### Day 1
 
-- https://www.youtube.com/watch?v=5pmSAEeMsfo&feature=youtu.be
+- Watch Fundamentals of Computer Hardware and Representations: https://www.youtube.com/watch?v=5pmSAEeMsfo&feature=youtu.be
 - Git Basics: https://git-scm.com/book/en/v2/Getting-Started-Git-Basics
 - A Pair is Better Than One: https://hackernoon.com/a-pair-is-better-than-one-e9d4514add9f?gi=9d9ae3d6a7c4
 
