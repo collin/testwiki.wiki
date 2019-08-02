@@ -79,3 +79,27 @@
 </details>
 
 [Back to top](#top)
+
+
+# Week 3
+
+### Day 1
+- React - All The Fundamental React Concepts Jammed Into This Single Medium Article: https://medium.freecodecamp.org/all-the-fundamental-react-js-concepts-jammed-into-this-single-medium-article-c83f9b53eac2
+- React - The 5 Things You Need to Know to Understand React: https://medium.freecodecamp.org/the-5-things-you-need-to-know-to-understand-react-a1dbd5d114a3
+
+### Day 2
+- Complete React Lifecycle: https://engineering.musefind.com/react-lifecycle-methods-how-and-when-to-use-them-2111a1b692b1
+
+### Day 3
+- Testing With Mocha: https://codeburst.io/how-to-test-javascript-with-mocha-the-basics-80132324752e
+
+### Day 4
+- MDN Docs on Promises: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise
+- Javascript Promises: https://developers.google.com/web/fundamentals/primers/promises
+- Express - Error Handling: https://expressjs.com/en/guide/error-handling.html
+
+### Day 5
+- Core Concepts: https://redux.js.org/introduction/coreconcepts
+- Three Principals: https://redux.js.org/introduction/threeprinciples
+
+[Back to top](#top)
